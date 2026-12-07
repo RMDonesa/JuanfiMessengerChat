@@ -143,3 +143,7 @@
     - Notify internet is down
 
   - Others
+
+---
+
+Maintained by Rey Maurice Donesa: Systems, Network, IoT & Solar Automation in General Santos City (https://rmdonesa.com/services/mikrotik-network/).
